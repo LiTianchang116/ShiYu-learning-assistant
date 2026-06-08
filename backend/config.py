@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 MIMO_API_KEY = os.getenv("MIMO_API_KEY", "")
-LLM_BASE_URL = "https://token-plan-cn.xiaomimimo.com/anthropic"
+LLM_BASE_URL = "https://token-plan-cn.xiaomimimo.com/v1"
 LLM_MODEL = "mimo-v2-pro"
 
 TEMP_DIR = os.path.join(os.path.dirname(__file__), "temp")
